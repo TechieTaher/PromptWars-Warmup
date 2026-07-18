@@ -1,0 +1,6 @@
+{
+  "name": "Cooking To-Do List",
+  "description": "An AI-powered micro-app that generates a personalized daily meal plan, interactive cooking to-do list, grocery checklist, substitutions, and budget feasibility analysis based on the user's daily schedule and preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
